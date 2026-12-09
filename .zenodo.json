@@ -1,0 +1,39 @@
+{
+  "title": "lean-lattice-sightlines: Pólya's orchard, rational sight lines and three gaps in Lean 4",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Radoff, Jon",
+      "affiliation": "Metavert LLC"
+    }
+  ],
+  "description": "<p>Lean 4 libraries about lattice points near lines through the origin, accepted by the Lean kernel with only the standard axioms (propext, Classical.choice, Quot.sound).</p><ul><li><b>Pólya's orchard</b>: with trees of radius r ≤ 1/2 at the nonzero lattice points, every ray from the origin passes within r/3 of a lattice point at forward distance at most 11/r (by Dirichlet's approximation theorem), nearly straight circular arcs are blocked as well, and nothing farther than 1000/r³ is visible from the origin along any circular arc.</li><li><b>Rational sight lines</b>: a tree that blocks two slopes blocks every slope between them; lattice points off the line of slope p/q are at squared distance at least 1/(p² + q²) from it; and slope-cover certificates in natural-number arithmetic, checked by the kernel with <code>decide</code>, prove that a finite orchard blocks every line of sight. Worked example: the orchard of Gaussian primes, which blocks every line of sight at squared radius 1/10 once it reaches norm 101, and never below 1/10.</li><li><b>Three gaps for return times</b>: for irrational α and 0 &lt; ε &lt; 1, the times n with {nα} ≤ ε are spaced by at most three distinct gaps a, b and a + b (Slater's theorem), so their empirical variance is bounded; the proportion of n ≤ N with {nα − c} in [s, t] tends to t − s, by an elementary block argument; and the first-return time to [0, ε] is given explicitly as a function of the starting point.</li></ul><p>The record contains the Lean sources, worked examples (with a small script that finds slope-cover certificates), a usage guide and an API reference, a Lake project pinned to Lean v4.33.1 and Mathlib v4.33.1, and CI that rebuilds everything and audits the axioms of the headline theorems. Written for MathOverflow questions 224015 and 483584. Produced by an AI agent pipeline (Claude Code, with OpenAI Codex workers on some lemmas) under the direction of Jon Radoff.</p>",
+  "license": "MIT",
+  "keywords": [
+    "Pólya's orchard problem",
+    "visibility",
+    "lattice points",
+    "Diophantine approximation",
+    "Dirichlet's approximation theorem",
+    "Gaussian primes",
+    "three-gap theorem",
+    "Kronecker sequences",
+    "equidistribution",
+    "formal verification",
+    "Lean 4",
+    "Mathlib"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathoverflow.net/questions/224015",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://mathoverflow.net/questions/483584",
+      "relation": "references",
+      "resource_type": "other"
+    }
+  ]
+}

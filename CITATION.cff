@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this library, please cite it as below."
+type: software
+title: "lean-lattice-sightlines: Pólya's orchard, rational sight lines and three gaps in Lean 4"
+version: 1.0.0
+# TODO(release-day): uncomment and fill in the two lines below once the release exists:
+# the date of the GitHub release and the DOI that Zenodo mints for it.
+# date-released: YYYY-MM-DD
+# doi: 10.5281/zenodo.NNNNNNNN
+license: MIT
+repository-code: "https://github.com/metavert-io/lean-lattice-sightlines"
+authors:
+  - family-names: Radoff
+    given-names: Jon
+    affiliation: "Metavert LLC"
+abstract: >-
+  Lean 4 libraries about lattice points near lines through the origin, accepted by the Lean kernel
+  with only the standard axioms. Pólya's orchard: with trees of radius r at the nonzero lattice
+  points, every ray from the origin passes within r/3 of a lattice point at forward distance at most
+  11/r, and nothing farther than 1000/r^3 is visible along any circular arc. Rational sight lines:
+  lattice points off the line of slope p/q stay at squared distance at least 1/(p^2 + q^2), and
+  slope-cover certificates checked by the kernel prove that a finite orchard blocks every line of
+  sight, with the Gaussian-prime orchard as a worked example. Three gaps: for irrational alpha the
+  times n with {n alpha} in [0, epsilon] are spaced by at most three different gaps (Slater's
+  theorem), with a bounded spacing variance, an elementary proof that n alpha - c is equidistributed
+  on intervals, and the first-return time as a function of the starting point. Pinned to Lean
+  v4.33.1 and Mathlib v4.33.1.
+keywords:
+  - Pólya's orchard problem
+  - visibility
+  - lattice points
+  - Diophantine approximation
+  - Dirichlet's approximation theorem
+  - Gaussian primes
+  - three-gap theorem
+  - Kronecker sequences
+  - equidistribution
+  - formal verification
+  - Lean 4
+  - Mathlib

@@ -1,0 +1,20 @@
+lean-lattice-sightlines
+https://github.com/metavert-io/lean-lattice-sightlines
+
+Code and Lean files: Copyright (c) 2026 Metavert LLC, MIT License (LICENSE).
+Documentation: Copyright (c) 2026 Jon Radoff, CC BY 4.0 (LICENSE-docs.md).
+
+Third-party material
+--------------------
+The one-line predicate `GaussTree` in LatticeSightlines/LatticeSight.lean (the Gaussian primes in the
+octant 0 <= b <= a) is the tree predicate of the Left to Solve formal statement of MathOverflow
+question 483584, and the critical radii checked in the worked example of that file are the ones that
+statement gives. The `gauss` orchard of examples/find_cover.py is the same predicate, written in
+Python. The statement was written by another Left to Solve contributor and is licensed under
+the Apache License, Version 2.0 (LICENSES/Apache-2.0.txt). The NOTICE of that repository
+(https://github.com/lefttosolve2/open-math-agents) reads:
+
+    Left to Solve (https://lefttosolve.com)
+    Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+
+Everything else in this repository was written for this work.

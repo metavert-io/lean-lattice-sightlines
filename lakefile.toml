@@ -1,0 +1,30 @@
+# lean-lattice-sightlines: lattice points near lines (Pólya's orchard, rational sight lines and the
+# three-gap theorem for return times) in Lean 4.
+#
+# Pinned to Lean v4.33.1 and Mathlib v4.33.1 (commit 0df444a360eaa60ab8c11dca51a86af692955474).
+# lake-manifest.json locks every dependency.
+
+name = "lattice_sightlines"
+keywords = ["math", "number theory", "diophantine approximation", "orchard problem", "three-gap theorem", "lean4", "mathlib"]
+defaultTargets = ["LatticeSightlines", "Examples"]
+
+[leanOptions]
+autoImplicit = true
+relaxedAutoImplicit = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+# The library: LatticeSightlines.Visibility, LatticeSightlines.LatticeSight, LatticeSightlines.ThreeGap.
+# Each file imports Mathlib only and can also be copied into another project on its own.
+[[lean_lib]]
+name = "LatticeSightlines"
+
+# Examples that use all three files: examples/Quickstart.lean (one use of each) and
+# examples/WorkedExamples.lean (longer examples, explained in docs/examples.md).
+[[lean_lib]]
+name = "Examples"
+srcDir = "examples"
+roots = ["Quickstart", "WorkedExamples"]
