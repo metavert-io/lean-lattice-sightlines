@@ -22,7 +22,7 @@ code and the documentation alike (one credited predicate is under the Apache Lic
 [![build](https://github.com/metavert-io/lean-lattice-sightlines/actions/workflows/build.yml/badge.svg)](https://github.com/metavert-io/lean-lattice-sightlines/actions/workflows/build.yml)
 [![Lean v4.33.1](https://img.shields.io/badge/Lean-v4.33.1-blue.svg)](lean-toolchain)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-<!-- TODO(release-day): add the Zenodo DOI badge here once Zenodo has minted the DOI. -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25060021.svg)](https://doi.org/10.5281/zenodo.25060021)
 
 ## Contents
 
@@ -262,14 +262,13 @@ the proofs fit together.
 If you use these libraries, please cite them. [CITATION.cff](CITATION.cff) has the same data (GitHub's "Cite this
 repository" button reads it).
 
-<!-- TODO(release-day): add doi = {10.5281/zenodo.…} to the BibTeX entry below once Zenodo has minted the DOI. -->
-
 ```bibtex
 @software{radoff_lean_lattice_sightlines_2026,
   author  = {Radoff, Jon},
   title   = {lean-lattice-sightlines: {P}{\'o}lya's orchard, rational sight lines and three gaps in {Lean} 4},
   year    = {2026},
   version = {1.0.0},
+  doi     = {10.5281/zenodo.25060021},
   url     = {https://github.com/metavert-io/lean-lattice-sightlines}
 }
 ```
