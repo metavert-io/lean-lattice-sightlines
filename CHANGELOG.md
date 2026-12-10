@@ -4,9 +4,7 @@ All notable changes to this project are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
-<!-- TODO(release-day): replace TODO(release-day) in the heading below with the date of the GitHub release. -->
-
-## [1.0.0] - TODO(release-day)
+## [1.0.0] - 2026-12-10
 
 First public release. Pinned to Lean `v4.33.1` and Mathlib `v4.33.1`.
 
@@ -34,7 +32,7 @@ First public release. Pinned to Lean `v4.33.1` and Mathlib `v4.33.1`.
   examples explained (`docs/examples.md`), `CONTRIBUTING.md`, and docstrings for every module and headline theorem.
 - Checks: `scripts/check_axioms.py` (the axioms of the 18 headline theorems) and a CI workflow that builds
   everything, rejects `sorry` and runs the axiom check.
-- Metadata and licences: `CITATION.cff`, `.zenodo.json`, `LICENSE` (MIT), `LICENSE-docs.md` (CC BY 4.0), `NOTICE`
-  and `LICENSES/Apache-2.0.txt` for the credited third-party predicate `GaussTree`.
+- Metadata and licences: `CITATION.cff`, `.zenodo.json`, `LICENSE` (MIT, for the code and the documentation),
+  `NOTICE` and `LICENSES/Apache-2.0.txt` for the credited third-party predicate `GaussTree`.
 
 [1.0.0]: https://github.com/metavert-io/lean-lattice-sightlines/releases/tag/v1.0.0

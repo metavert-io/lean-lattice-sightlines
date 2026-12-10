@@ -43,6 +43,6 @@ examples in [docs/examples.md](docs/examples.md) and check what it prints with `
 
 ## Licence of contributions
 
-By contributing you agree that your code and Lean files are released under the MIT License ([LICENSE](LICENSE)) and
-your documentation under CC BY 4.0 ([LICENSE-docs.md](LICENSE-docs.md)), like the rest of the repository. If you add
-material written by someone else, keep its licence and credit it in [NOTICE](NOTICE).
+By contributing you agree that your code, Lean files and documentation are released under the MIT License
+([LICENSE](LICENSE)), like the rest of the repository. If you add material written by someone else, keep its licence
+and credit it in [NOTICE](NOTICE).

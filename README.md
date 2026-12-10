@@ -16,9 +16,12 @@ Every proof is checked by the Lean kernel using only the standard axioms (`prope
   `n ≤ N` with `{nα − c} ∈ [s, t]` tends to `t − s`, and the first-return time is given explicitly as a function
   of the starting point.
 
-Pinned to Lean `v4.33.1` and Mathlib `v4.33.1`. Each library file imports only `Mathlib`. Code under the MIT
-License, documentation under CC BY 4.0.
+Pinned to Lean `v4.33.1` and Mathlib `v4.33.1`. Each library file imports only `Mathlib`. MIT License, for the
+code and the documentation alike (one credited predicate is under the Apache License 2.0: see [Licences](#licences)).
 
+[![build](https://github.com/metavert-io/lean-lattice-sightlines/actions/workflows/build.yml/badge.svg)](https://github.com/metavert-io/lean-lattice-sightlines/actions/workflows/build.yml)
+[![Lean v4.33.1](https://img.shields.io/badge/Lean-v4.33.1-blue.svg)](lean-toolchain)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 <!-- TODO(release-day): add the Zenodo DOI badge here once Zenodo has minted the DOI. -->
 
 ## Contents
@@ -123,7 +126,7 @@ every line of sight with slope in `[0, 1]`, from a certificate found by `example
 | [.github/workflows/build.yml](.github/workflows/build.yml) | CI: build, no `sorry`, axiom check |
 | `lakefile.toml`, `lake-manifest.json`, `lean-toolchain` | The Lake project, pinned to Lean and Mathlib `v4.33.1` |
 | [CITATION.cff](CITATION.cff), `.zenodo.json` | Citation metadata |
-| [LICENSE](LICENSE), [LICENSE-docs.md](LICENSE-docs.md), [NOTICE](NOTICE), [LICENSES/](LICENSES/) | Licences and third-party credit |
+| [LICENSE](LICENSE), [NOTICE](NOTICE), [LICENSES/](LICENSES/) | Licences and third-party credit |
 | [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md) | How to contribute; what changed in each version |
 
 The main declarations, file by file:
@@ -273,11 +276,11 @@ repository" button reads it).
 
 ## Licences
 
-- Code and Lean files: MIT License, © 2026 Metavert LLC ([LICENSE](LICENSE)).
-- Documentation (this README, `CONTRIBUTING.md`, `CHANGELOG.md` and everything in `docs/`): CC BY 4.0,
-  © 2026 Jon Radoff ([LICENSE-docs.md](LICENSE-docs.md)).
-- Third-party material: the one-line predicate `GaussTree` follows a Left to Solve statement under the Apache
-  License 2.0 ([NOTICE](NOTICE), [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
+- MIT License, © 2026 Metavert LLC ([LICENSE](LICENSE)): the Lean files, the examples, the scripts, the workflow and
+  the documentation (this README, `CONTRIBUTING.md`, `CHANGELOG.md` and everything in `docs/`).
+- Third-party material: the one-line predicate `GaussTree` (and the same predicate as the `gauss` orchard of
+  `examples/find_cover.py`) follows a Left to Solve statement under the Apache License 2.0 ([NOTICE](NOTICE),
+  [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
 
 ## Contributing
 

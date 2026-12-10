@@ -3,9 +3,9 @@ message: "If you use this library, please cite it as below."
 type: software
 title: "lean-lattice-sightlines: Pólya's orchard, rational sight lines and three gaps in Lean 4"
 version: 1.0.0
-# TODO(release-day): uncomment and fill in the two lines below once the release exists:
-# the date of the GitHub release and the DOI that Zenodo mints for it.
-# date-released: YYYY-MM-DD
+date-released: 2026-12-10
+# TODO(release-day): uncomment and fill in the line below once Zenodo has minted the DOI for this release,
+# and check that date-released is the day of the GitHub release.
 # doi: 10.5281/zenodo.NNNNNNNN
 license: MIT
 repository-code: "https://github.com/metavert-io/lean-lattice-sightlines"

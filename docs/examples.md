@@ -2,8 +2,9 @@
 
 This page walks through [`examples/WorkedExamples.lean`](../examples/WorkedExamples.lean), which `lake build` checks
 along with the library, and through [`examples/find_cover.py`](../examples/find_cover.py), which finds slope-cover
-certificates. The Lean code below is copied from that file (MIT License, like all code in the repository). To check
-it yourself after `lake exe cache get` and `lake build`:
+certificates. The Lean code below is copied from that file (MIT License, like this page and the rest of the
+repository apart from the one predicate credited in [NOTICE](../NOTICE)). To check it yourself after
+`lake exe cache get` and `lake build`:
 
 ```bash
 lake env lean examples/WorkedExamples.lean

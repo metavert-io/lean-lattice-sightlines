@@ -1,8 +1,8 @@
 lean-lattice-sightlines
 https://github.com/metavert-io/lean-lattice-sightlines
 
-Code and Lean files: Copyright (c) 2026 Metavert LLC, MIT License (LICENSE).
-Documentation: Copyright (c) 2026 Jon Radoff, CC BY 4.0 (LICENSE-docs.md).
+Copyright (c) 2026 Metavert LLC. The code, the Lean files and the documentation in this repository
+are licensed under the MIT License (LICENSE), apart from the third-party material below.
 
 Third-party material
 --------------------
